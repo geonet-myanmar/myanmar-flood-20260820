@@ -1,0 +1,14 @@
+# Intermediate GeoTIFFs -- up to ~1 GB per run, fully regenerable from GEE.
+_gee_tmp/
+
+# Run logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# NOTE: assets/ is deliberately NOT ignored.
+# The two 10 m SAR backdrops are far too large to base64-embed, so index.html
+# references them by relative path.  Publishing the page without assets/ gives
+# a dashboard whose flood and SAR layers are dead links.

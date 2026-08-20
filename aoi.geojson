@@ -1,0 +1,23 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Name_EN": "Ayeyarwady delta and Bago (West) flood AOI, Rakhine coast to Bago"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [95.674438, 18.781517],
+            [94.3293, 18.51933],
+            [94.820251, 16.1329],
+            [96.185303, 16.399201],
+            [95.674438, 18.781517]
+          ]
+        ]
+      }
+    }
+  ]
+}
